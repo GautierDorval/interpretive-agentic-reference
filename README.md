@@ -13,6 +13,18 @@ This repository is **not**:
 
 It is a **reference implementation repository**.
 
+## Related research publication / Publication de recherche associée
+
+**Book DOI / DOI du livre** [![Book DOI: 10.5281/zenodo.24422492](https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg)](https://doi.org/10.5281/zenodo.24422492)
+
+Gautier Dorval (2026). [*Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies*](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
+
+**EN.** The monograph develops the broader research framework for governed context and controlled action admission. This repository remains a separately scoped executable reference; its examples and code are cited by their own source revision.
+
+**FR.** La monographie développe le cadre de recherche plus large du contexte gouverné et de l’admission contrôlée d’actions. Ce dépôt reste une référence exécutable au périmètre distinct ; ses exemples et son code se citent par leur propre révision source.
+
+Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation / Citation du livre (BibTeX)](docs/publications/zenodo-24422492.bib) · [Author ORCID / ORCID de l’auteur](https://orcid.org/0009-0000-2056-3271).
+
 ## Role in the multisite ecosystem
 
 This repository belongs to a wider public ecosystem, but its role is intentionally narrow.
